@@ -1,39 +1,128 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gerador de Senhas</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <div class="container">
+    <main class="container">
+
         <div class="header">
-            <h1>Gerador de Senhas</h1>
+            <div class="logo">🔐</div>
+            <div>
+                <h1>Gerador de Senhas</h1>
+                <p>Crie senhas fortes e seguras em segundos</p>
+            </div>
         </div>
 
-        <div class="display-box">
-            <span id="password">Senha</span>
-            <button class="copy-btn" id="copyBtn" title="Copiar">Copiar</button>
-        </div>
+        <section class="password-card">
 
-        <div class="custom-section">
+            <div class="password-display">
+                <span id="password">Clique em gerar</span>
+
+                <button id="copyBtn" class="copy-btn" title="Copiar senha">
+                    📋
+                </button>
+            </div>
+
+            <div class="strength">
+                <div class="strength-info">
+                    <span>Força da senha</span>
+                    <strong id="strengthText">—</strong>
+                </div>
+
+                <div class="strength-bar">
+                    <div id="strengthFill"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="settings">
+
             <h2>Personalize sua senha</h2>
 
-            <div class="control-group">
-                <span class="control-label">Número de caracteres</span>
+            <div class="length-section">
+
+                <div class="setting-title">
+                    <span>Tamanho da senha</span>
+                    <strong id="lengthVal">12</strong>
+                </div>
+
                 <div class="counter">
-    <button id="decrement">-</button>
-    <span id="lengthVal">12</span>
-    <button id="increment">+</button>
-</div>
-</div>
+                    <button id="decrement">−</button>
 
-<button class="generate-btn" id="generateBtn">Gerar Nova Senha</button>
-</div>
-</div>
+                    <input
+                        type="range"
+                        id="length"
+                        min="4"
+                        max="40"
+                        value="12"
+                    >
 
-<script src="script.js"></script>
+                    <button id="increment">+</button>
+                </div>
+
+            </div>
+
+            <div class="options">
+
+                <label class="option">
+                    <input type="checkbox" id="uppercase" checked>
+                    <span class="checkmark"></span>
+                    <div>
+                        <strong>Maiúsculas</strong>
+                        <small>A-Z</small>
+                    </div>
+                </label>
+
+                <label class="option">
+                    <input type="checkbox" id="lowercase" checked>
+                    <span class="checkmark"></span>
+                    <div>
+                        <strong>Minúsculas</strong>
+                        <small>a-z</small>
+                    </div>
+                </label>
+
+                <label class="option">
+                    <input type="checkbox" id="numbers" checked>
+                    <span class="checkmark"></span>
+                    <div>
+                        <strong>Números</strong>
+                        <small>0-9</small>
+                    </div>
+                </label>
+
+                <label class="option">
+                    <input type="checkbox" id="symbols" checked>
+                    <span class="checkmark"></span>
+                    <div>
+                        <strong>Símbolos</strong>
+                        <small>!@#$%</small>
+                    </div>
+                </label>
+
+            </div>
+
+            <button class="generate-btn" id="generateBtn">
+                <span>⚡</span>
+                Gerar Nova Senha
+            </button>
+
+        </section>
+
+        <footer>
+            🔒 Sua senha é gerada localmente no navegador.
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
