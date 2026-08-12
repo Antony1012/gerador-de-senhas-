@@ -358,3 +358,19 @@ footer {
         font-size: 16px;
     }
 }
+#password {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #f5f7ff;
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#password::placeholder {
+    color: #59647d;
+    font-weight: normal;
+}
